@@ -1,0 +1,26 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.header {
+  font-size: 28px;
+}
+.signup-form {
+  width: 95%;
+  max-width: 700px;
+}
+.body-form {
+  background-color: white;
+}
+.input-group {
+  flex-direction: column;
+  margin: 1rem 0.8rem;
+  color: #2a7ff3;
+  font-weight: 700;
+}
+
+.form-control:focus {
+  box-shadow: none;
+  border: 2px solid #2a7ff3;
+}

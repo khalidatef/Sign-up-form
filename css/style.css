@@ -1,0 +1,29 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+:root {
+  --blue: #1877f2;
+}
+.head {
+  color: var(--blue);
+  font-size: 60px;
+}
+.forgetPass:hover {
+  text-decoration: underline !important;
+  cursor: pointer;
+}
+.createAccButton {
+  background-color: rgb(12, 165, 12);
+}
+.createAccButton:hover {
+  background-color: green;
+}
+.bottom {
+  font-size: 14px;
+  gap: 0.3125rem;
+}
+.createPageHoveer:hover {
+  text-decoration: underline !important;
+}
